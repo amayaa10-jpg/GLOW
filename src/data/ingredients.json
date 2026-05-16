@@ -1,0 +1,110 @@
+[
+    {
+      "id": 1, "icon": "✨", "name": "Niacinamide", "sub": "Vitamin B3 • Water-Soluble",
+      "status": "aman", "statusLabel": "Aman untuk semua kulit",
+      "waktu": "pm", "waktuLabel": "☀️🌙 Pagi & Malam",
+      "desc": "Bahan multifungsi terbaik. Bekerja di semua jenis kulit tanpa iritasi. Mengontrol produksi sebum, memperkecil tampilan pori, mencerahkan, dan memperkuat skin barrier dalam satu bahan.",
+      "benefit": "✓ Brightening   ✓ Pori   ✓ Barrier   ✓ Acne",
+      "tableManfaat": "Mencerahkan, memperkecil pori, mengontrol minyak",
+      "tableCocok": "Semua jenis kulit", "tableWaktu": "Pagi & Malam"
+    },
+    {
+      "id": 2, "icon": "🍊", "name": "Vitamin C", "sub": "Ascorbic Acid • Antioksidan",
+      "status": "aman", "statusLabel": "Aman — pakai di pagi hari",
+      "waktu": "p", "waktuLabel": "☀️ Pagi hari saja",
+      "desc": "Antioksidan terkuat untuk kulit. Melindungi dari radikal bebas dan UV, mencerahkan kulit kusam, serta memudarkan bekas jerawat. Pilih formula stabil (Ascorbyl Glucoside) jika kulit sensitif.",
+      "benefit": "✓ Brightening   ✓ Anti-UV   ✓ Bekas jerawat",
+      "tableManfaat": "Antioksidan kuat, brightening, memudarkan bekas jerawat",
+      "tableCocok": "Kulit kusam & bekas jerawat", "tableWaktu": "Pagi"
+    },
+    {
+      "id": 3, "icon": "🌙", "name": "Retinol", "sub": "Vitamin A • Retinoid",
+      "status": "hati", "statusLabel": "Hati-hati — mulai pelan",
+      "waktu": "m", "waktuLabel": "🌙 Malam hari saja",
+      "desc": "Raja anti-aging. Mempercepat pergantian sel kulit, merangsang kolagen, dan mengatasi jerawat. Mulai dengan konsentrasi rendah (0.025%) 2x seminggu. Wajib sunscreen di pagi hari!",
+      "benefit": "✓ Anti-aging   ✓ Jerawat   ✓ Kolagen   ✓ Tekstur",
+      "tableManfaat": "Anti-aging, regenerasi sel, mengatasi jerawat",
+      "tableCocok": "Kulit dewasa & berjerawat", "tableWaktu": "Malam"
+    },
+    {
+      "id": 4, "icon": "💧", "name": "Hyaluronic Acid", "sub": "HA • Humektan",
+      "status": "aman", "statusLabel": "Aman untuk semua kulit",
+      "waktu": "pm", "waktuLabel": "☀️🌙 Pagi & Malam",
+      "desc": "Humektan super yang mampu menahan 1000x beratnya dalam air. Menghidrasi tanpa menyumbat pori, cocok layering dengan produk lain. Aplikasikan di kulit lembab untuk hasil optimal.",
+      "benefit": "✓ Hidrasi   ✓ Plumping   ✓ Non-comedogenic",
+      "tableManfaat": "Hidrasi berlapis, mengisi kelembapan, plumping",
+      "tableCocok": "Semua jenis kulit", "tableWaktu": "Pagi & Malam"
+    },
+    {
+      "id": 5, "icon": "🔬", "name": "AHA (Glycolic Acid)", "sub": "Alpha Hydroxy Acid • Exfoliant",
+      "status": "hati", "statusLabel": "Hati-hati — jangan terlalu sering",
+      "waktu": "m", "waktuLabel": "🌙 Malam (2-3x/minggu)",
+      "desc": "Eksfoliasi kimia permukaan kulit. Mengangkat sel kulit mati, meratakan tekstur, dan membantu penyerapan produk berikutnya. Gunakan 2-3x seminggu, tidak setiap hari. Wajib SPF!",
+      "benefit": "✓ Tekstur   ✓ Brightening   ✓ Penyerapan produk",
+      "tableManfaat": "Eksfoliasi permukaan, tekstur halus, brightening",
+      "tableCocok": "Kulit kering & kusam", "tableWaktu": "Malam"
+    },
+    {
+      "id": 6, "icon": "🧴", "name": "BHA (Salicylic Acid)", "sub": "Beta Hydroxy Acid • Oil-Soluble",
+      "status": "hati", "statusLabel": "Hati-hati — sensitif kulit",
+      "waktu": "m", "waktuLabel": "🌙 Malam (2-3x/minggu)",
+      "desc": "Satu-satunya eksfolian yang larut minyak, bisa masuk ke dalam pori. Ideal untuk kulit berminyak dan berkomedo. Memiliki sifat anti-inflamasi alami. Gunakan malam hari, 2-3x seminggu.",
+      "benefit": "✓ Komedo   ✓ Jerawat   ✓ Pori dalam",
+      "tableManfaat": "Membersihkan pori dari dalam, anti jerawat",
+      "tableCocok": "Kulit berminyak & berjerawat", "tableWaktu": "Malam"
+    },
+    {
+      "id": 7, "icon": "🛡️", "name": "Ceramide", "sub": "Lipid • Barrier Repair",
+      "status": "aman", "statusLabel": "Aman untuk semua kulit",
+      "waktu": "pm", "waktuLabel": "☀️🌙 Pagi & Malam",
+      "desc": "Komponen alami skin barrier yang melindungi kulit dari iritan luar dan mencegah kehilangan air. Sangat penting untuk kulit kering, sensitif, atau yang sedang recovery dari eksfoliasi berlebih.",
+      "benefit": "✓ Barrier   ✓ Hidrasi   ✓ Sensitif aman",
+      "tableManfaat": "Memperkuat skin barrier, mengunci kelembapan",
+      "tableCocok": "Kulit kering & sensitif", "tableWaktu": "Pagi & Malam"
+    },
+    {
+      "id": 8, "icon": "⚗️", "name": "Peptide", "sub": "Amino Acid Chain • Anti-Aging",
+      "status": "aman", "statusLabel": "Aman — semua kulit",
+      "waktu": "pm", "waktuLabel": "☀️🌙 Pagi & Malam",
+      "desc": "Rangkaian asam amino yang memberi sinyal kulit untuk memproduksi kolagen lebih banyak. Meningkatkan elastisitas, mengurangi garis halus, dan memperkuat struktur kulit. Bisa dikombinasi dengan banyak bahan.",
+      "benefit": "✓ Kolagen   ✓ Elastisitas   ✓ Anti-aging",
+      "tableManfaat": "Produksi kolagen, anti-aging, elastisitas kulit",
+      "tableCocok": "Semua kulit, terutama dewasa", "tableWaktu": "Pagi & Malam"
+    },
+    {
+      "id": 9, "icon": "⚡", "name": "Benzoyl Peroxide", "sub": "BP • Antibakteri",
+      "status": "hati", "statusLabel": "Hati-hati — bisa iritasi",
+      "waktu": "m", "waktuLabel": "🌙 Malam — spot treatment",
+      "desc": "Senjata ampuh melawan jerawat aktif dengan membunuh bakteri P.acnes. Mulai dengan konsentrasi rendah (2.5%). Hanya gunakan sebagai spot treatment. Bisa memutihkan kain/bantal — hati-hati!",
+      "benefit": "✓ Jerawat aktif   ✓ Antibakteri",
+      "tableManfaat": "Membunuh bakteri jerawat, mengeringkan bintil",
+      "tableCocok": "Kulit berjerawat aktif", "tableWaktu": "Malam"
+    },
+    {
+      "id": 10, "icon": "🌿", "name": "Zinc PCA", "sub": "Mineral",
+      "status": "aman", "statusLabel": "Aman untuk semua kulit",
+      "waktu": "pm", "waktuLabel": "☀️🌙 Pagi & Malam",
+      "desc": "Mineral yang mengontrol produksi sebum secara alami, memiliki sifat anti-inflamasi, dan membantu penyembuhan jerawat lebih cepat tanpa mengeringkan kulit secara berlebihan.",
+      "benefit": "✓ Sebum control   ✓ Anti-inflamasi   ✓ Penyembuhan jerawat",
+      "tableManfaat": "Mengontrol sebum, anti inflamasi, penyembuhan jerawat",
+      "tableCocok": "Kulit berminyak & berjerawat", "tableWaktu": "Pagi & Malam"
+    },
+    {
+      "id": 11, "icon": "🌸", "name": "Kojic Acid", "sub": "Brightening Agent",
+      "status": "hati", "statusLabel": "Hati-hati — mulai pelan",
+      "waktu": "m", "waktuLabel": "🌙 Malam hari",
+      "desc": "Agen pencerah yang menghambat produksi melanin untuk memudarkan hiperpigmentasi dan flek hitam. Gunakan malam hari dan selalu pakai sunscreen. Tidak cocok untuk kulit sensitif.",
+      "benefit": "✓ Hiperpigmentasi   ✓ Flek hitam   ✓ Brightening",
+      "tableManfaat": "Menghambat produksi melanin, memudarkan hiperpigmentasi",
+      "tableCocok": "Kulit berminyak & kusam", "tableWaktu": "Malam"
+    },
+    {
+      "id": 12, "icon": "⚠️", "name": "Hydroquinone", "sub": "Depigmenting",
+      "status": "hindari", "statusLabel": "Perlu Resep Dokter",
+      "waktu": "m", "waktuLabel": "🌙 Malam (resep dokter)",
+      "desc": "Agen depigmentasi paling kuat. Efektif untuk hiperpigmentasi berat, namun harus digunakan di bawah pengawasan dokter. Penggunaan jangka panjang bisa berbahaya dan tidak dijual bebas.",
+      "benefit": "✓ Hiperpigmentasi berat   ✓ Flek hitam",
+      "tableManfaat": "Menghambat melanin kuat, memudarkan flek hitam",
+      "tableCocok": "Hiperpigmentasi berat", "tableWaktu": "Malam (resep dokter)"
+    }
+  ]
